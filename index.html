@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ahmet Karademir — Personal Website — 2000s Retro Design">
+    <title>★ Ahmet Karademir - Personal Page ★</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Starfield Canvas -->
+    <canvas id="starfield"></canvas>
+
+    <!-- Cursor Trail -->
+    <div id="cursor-trail"></div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+
+        <!-- Top Banner -->
+        <div class="top-banner">
+            <div class="banner-stars">===★===★===★===</div>
+            <div class="banner-content">
+                <h1 class="premium-title">Ahmet Karademir</h1>
+                <p class="premium-subtitle">[ Personal Website ]</p>
+            </div>
+            <div class="banner-stars">===★===★===★===</div>
+        </div>
+
+        <!-- Marquee -->
+        <div class="marquee-container">
+            <div class="marquee-border-top"></div>
+            <marquee behavior="scroll" direction="left" scrollamount="3" class="retro-marquee">
+                ★ ★ ★ WELCOME! This is my personal website! ★ ★ ★ Last update: June 2026 ★ ★ ★ Site is still under
+                construction! ★ ★ ★
+            </marquee>
+            <div class="marquee-border-bottom"></div>
+        </div>
+
+        <!-- Content Layout (Old-school table look) -->
+        <div class="content-layout">
+
+            <!-- Left Sidebar -->
+            <div class="sidebar left-sidebar">
+                <div class="sidebar-box">
+                    <div class="box-title">☆ Navigation ☆</div>
+                    <ul class="nav-links">
+                        <li><a href="#about" class="nav-link">► About Me</a></li>
+                        <li><a href="#playlists" class="nav-link">► Playlists</a></li>
+                        <li><a href="#garage" class="nav-link">► Rides & Dreams</a></li>
+                        <li><a href="#contact" class="nav-link">► Contact</a></li>
+                        <li><a href="#guestbook" class="nav-link">► Guestbook</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="box-title">☆ Site Info ☆</div>
+                    <div class="site-info">
+                        <p>🔨 Built: 2026</p>
+                        <p>🖥️ Best view:<br>1024x768</p>
+                        <p>🌐 HTML + CSS + JS</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="box-title">☆ Weather ☆</div>
+                    <div class="weather-widget" id="weatherWidget">
+                        <div class="weather-icon" id="weatherIcon">⏳</div>
+                        <div class="weather-text" id="weatherText">Loading...</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-box construction-box">
+                    <div class="construction-icon">🚧</div>
+                    <div class="blink">UNDER CONSTRUCTION!</div>
+                    <div class="construction-icon">🚧</div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="main-content">
+
+                <!-- About Me Section -->
+                <div class="content-box" id="about">
+                    <div class="content-title">
+                        <span class="title-decoration">»»———</span>
+                        ★ ABOUT ME ★
+                        <span class="title-decoration">———««</span>
+                    </div>
+                    <div class="about-section">
+                        <div class="about-photo-container">
+                            <div class="crt-monitor">
+                                <div class="crt-bezel">
+                                    <div class="crt-screen">
+                                        <div class="crt-scanlines"></div>
+                                        <div class="crt-initials">540</div>
+                                        <div class="crt-cursor">_</div>
+                                    </div>
+                                </div>
+                                <div class="crt-bottom">
+                                    <div class="crt-led"></div>
+                                    <div class="crt-brand">RetroVision™</div>
+                                    <div class="crt-buttons">
+                                        <div class="crt-btn"></div>
+                                        <div class="crt-btn"></div>
+                                    </div>
+                                </div>
+                                <div class="crt-stand"></div>
+                            </div>
+                        </div>
+                        <div class="about-text">
+                            <p class="greeting">Hey! I'm <span class="highlight-name">Ahmet Karademir</span>! 🤘</p>
+                            <p>27 y/o Software Engineer at <span class="highlight-name">Alternatif Bank</span> — the
+                                Turkish arm of The Commercial Bank (Q.S.C.).</p>
+                            <p>I build stuff with .NET, Node.js, Spring, React, Flutter & Angular. Technology-agnostic
+                                by nature — if it compiles, I can ship it.</p>
+                            <br>
+                            <p class="info-line">📍 <span class="info-label">Location:</span> Turkey</p>
+                            <p class="info-line">💻 <span class="info-label">Interests:</span> Cars, Cloud, Software
+                                Architecture</p>
+                            <p class="info-line">🎮 <span class="info-label">Hobbies:</span> Painting, Game Development
+                            </p>
+                            <p class="info-line">📚 <span class="info-label">Education:</span> B.Sc. in MIS — Boğaziçi
+                                University '23</p>
+                            <p class="info-line">🏢 <span class="info-label">Work:</span> Software Engineer @ Alternatif
+                                Bank</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YouTube Playlists Section -->
+                <div class="content-box" id="playlists">
+                    <div class="content-title">
+                        <span class="title-decoration">»»———</span>
+                        ★ MY PLAYLISTS ★
+                        <span class="title-decoration">———««</span>
+                    </div>
+                    <div class="playlists-section">
+                        <p class="playlist-intro">My favorite music and playlists! 🎧</p>
+
+                        <div class="playlist-grid">
+                            <!-- Playlist 1 -->
+                            <div class="playlist-card">
+                                <div class="playlist-icon">🚗</div>
+                                <div class="playlist-name">bmwLowSociety</div>
+                                <div class="playlist-desc">San Andreas vibes & street beats</div>
+                                <a href="https://www.youtube.com/watch?v=yoYZf-lBF_U&list=PL9XWNFL6xSerr72X-gXf15Do1wBPctgui"
+                                    class="playlist-link" target="_blank">▶ LISTEN</a>
+                            </div>
+
+                            <!-- Playlist 2 -->
+                            <div class="playlist-card">
+                                <div class="playlist-icon">🎸</div>
+                                <div class="playlist-name">Analog Echoes</div>
+                                <div class="playlist-desc">Led Zeppelin, Pink Floyd & more</div>
+                                <a href="https://www.youtube.com/watch?v=Ly6ZhQVnVow&list=PL9XWNFL6xSerr9-SkDF5BsndnnC-GlNxD"
+                                    class="playlist-link" target="_blank">▶ LISTEN</a>
+                            </div>
+
+                            <!-- Playlist 3 -->
+                            <div class="playlist-card">
+                                <div class="playlist-icon">🌀</div>
+                                <div class="playlist-name">neural drift</div>
+                                <div class="playlist-desc">Vibes for the elevated mind</div>
+                                <a href="https://www.youtube.com/watch?v=ySLc8gZ3oEc&list=PL9XWNFL6xSerdnk1PaN89_M4yOHcy1O8e"
+                                    class="playlist-link" target="_blank">▶ LISTEN</a>
+                            </div>
+
+                            <!-- Playlist 4 -->
+                            <div class="playlist-card">
+                                <div class="playlist-icon">🔥</div>
+                                <div class="playlist-name">Neon Overdrive</div>
+                                <div class="playlist-desc">High energy & pure hype</div>
+                                <a href="https://www.youtube.com/watch?v=7LUm-E4GPU8&list=PL9XWNFL6xSerCPdGmv08lUB_cJ3oo_Dly" class="playlist-link" target="_blank">▶ LISTEN</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- My Garage Section -->
+                <div class="content-box" id="garage">
+                    <div class="content-title">
+                        <span class="title-decoration">»»———</span>
+                        ★ RIDES & DREAMS ★
+                        <span class="title-decoration">———««</span>
+                    </div>
+                    <div class="garage-section">
+                        <h3 class="garage-subtitle">/// MY CAR</h3>
+                        <div class="my-car-container">
+                            <div class="car-card my-car-card">
+                                <div class="car-header">
+                                    <span class="car-brand">HONDA</span>
+                                    <span class="car-year">2020</span>
+                                </div>
+                                <div class="car-name">Civic FC5</div>
+                                <div class="car-image-container my-car-image-container">
+                                    <img src="my_civic.png" alt="Ahmet and his Honda Civic FC5" class="car-image">
+                                </div>
+                                <div class="car-specs">
+                                    <div class="spec">
+                                        <div class="spec-value">120</div>
+                                        <div class="spec-label">HP</div>
+                                    </div>
+                                    <div class="spec">
+                                        <div class="spec-value">10.0s</div>
+                                        <div class="spec-label">0–100</div>
+                                    </div>
+                                    <div class="spec">
+                                        <div class="spec-value">200</div>
+                                        <div class="spec-label">KM/H</div>
+                                    </div>
+                                </div>
+                                <div class="car-tag">1.6 i-DTEC Turbo Diesel · FWD · Daily Driven</div>
+                            </div>
+                        </div>
+
+                        <h3 class="garage-subtitle">/// DREAM CARS</h3>
+                        <div class="garage-grid">
+                            <!-- Dream Car 1 -->
+                            <div class="car-card">
+                                <div class="car-header">
+                                    <span class="car-brand">BMW</span>
+                                    <span class="car-year">1986</span>
+                                </div>
+                                <div class="car-name">M3 E30</div>
+                                <div class="car-image-container">
+                                    <img src="bmw_e30.png" alt="BMW M3 E30 Pixel Art" class="car-image">
+                                </div>
+                                <div class="car-specs">
+                                    <div class="spec">
+                                        <div class="spec-value">200</div>
+                                        <div class="spec-label">HP</div>
+                                    </div>
+                                    <div class="spec">
+                                        <div class="spec-value">6.7s</div>
+                                        <div class="spec-label">0–100</div>
+                                    </div>
+                                    <div class="spec">
+                                        <div class="spec-value">235</div>
+                                        <div class="spec-label">KM/H</div>
+                                    </div>
+                                </div>
+                                <div class="car-tag">2.3L I4 S14 · RWD</div>
+                            </div>
+                            <div class="car-card">
+                                <div class="car-header">
+                                    <span class="car-brand">Toyota</span>
+                                    <span class="car-year">1998</span>
+                                </div>
+                                <div class="car-name">Supra MK4</div>
+                                <div class="car-image-container">
+                                    <img src="supra_mk4.png" alt="Toyota Supra MK4 Pixel Art" class="car-image">
+                                </div>
+                                <div class="car-specs">
+                                    <div class="spec">
+                                        <div class="spec-value">320</div>
+                                        <div class="spec-label">HP</div>
+                                    </div>
+                                    <div class="spec">
+                                        <div class="spec-value">4.6s</div>
+                                        <div class="spec-label">0–100</div>
+                                    </div>
+                                    <div class="spec">
+                                        <div class="spec-value">250</div>
+                                        <div class="spec-label">KM/H</div>
+                                    </div>
+                                </div>
+                                <div class="car-tag">3.0L Twin-Turbo 2JZ · RWD</div>
+                            </div>
+                            <div class="car-card">
+                                <div class="car-header">
+                                    <span class="car-brand">Nissan</span>
+                                    <span class="car-year">2003</span>
+                                </div>
+                                <div class="car-name">350Z</div>
+                                <div class="car-image-container">
+                                    <img src="nissan_350z.png" alt="Nissan 350Z Pixel Art" class="car-image">
+                                </div>
+                                <div class="car-specs">
+                                    <div class="spec">
+                                        <div class="spec-value">287</div>
+                                        <div class="spec-label">HP</div>
+                                    </div>
+                                    <div class="spec">
+                                        <div class="spec-value">5.9s</div>
+                                        <div class="spec-label">0–100</div>
+                                    </div>
+                                    <div class="spec">
+                                        <div class="spec-value">250</div>
+                                        <div class="spec-label">KM/H</div>
+                                    </div>
+                                </div>
+                                <div class="car-tag">3.5L V6 VQ35DE · RWD</div>
+                            </div>
+
+                            <!-- Dream Car 2 -->
+
+
+                            <!-- Dream Car 3 -->
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Contact Section -->
+                <div class="content-box" id="contact">
+                    <div class="content-title">
+                        <span class="title-decoration">»»———</span>
+                        ★ CONTACT ★
+                        <span class="title-decoration">———««</span>
+                    </div>
+                    <div class="contact-section">
+                        <p>Feel free to reach out:</p>
+                        <div class="contact-links">
+                            <a href="mailto:ahmtk1910@gmail.com" class="contact-item">✉ Email: ahmtk1910@gmail.com</a>
+                            <a href="https://www.instagram.com/besyuzkirk/" class="contact-item" target="_blank">📸
+                                Instagram: @besyuzkirk</a>
+                            <a href="https://github.com/besyuzkirk" class="contact-item" target="_blank">🐱 GitHub:
+                                @besyuzkirk</a>
+                            <a href="https://www.linkedin.com/in/ahmet-karademir-66a53b16a/" class="contact-item"
+                                target="_blank">💼 LinkedIn: Ahmet Karademir</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Guestbook Section -->
+                <div class="content-box" id="guestbook">
+                    <div class="content-title">
+                        <span class="title-decoration">»»———</span>
+                        ★ GUESTBOOK ★
+                        <span class="title-decoration">———««</span>
+                    </div>
+                    <div class="guestbook-section">
+                        <div class="guestbook-form">
+                            <p>Leave a message! ✏️</p>
+                            <input type="text" id="guestName" class="retro-input" placeholder="Your name...">
+                            <textarea id="guestMessage" class="retro-textarea" placeholder="Your message..."
+                                rows="3"></textarea>
+                            <button id="guestSubmit" class="retro-button" onclick="addGuestbookEntry()">📝
+                                SUBMIT</button>
+                        </div>
+                        <div class="guestbook-entries" id="guestbookEntries">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="sidebar right-sidebar">
+                <div class="sidebar-box">
+                    <div class="box-title">☆ Visitors ☆</div>
+                    <div class="visitor-counter">
+                        <div class="counter-label">This page was visited by:</div>
+                        <div class="counter-display">
+                            <span class="counter-digit" id="digit1">0</span>
+                            <span class="counter-digit" id="digit2">0</span>
+                            <span class="counter-digit" id="digit3">1</span>
+                            <span class="counter-digit" id="digit4">3</span>
+                            <span class="counter-digit" id="digit5">3</span>
+                            <span class="counter-digit" id="digit6">7</span>
+                        </div>
+                        <div class="counter-label">people visited!</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="box-title">☆ Clock ☆</div>
+                    <div class="clock-widget" id="clockWidget">
+                        <div class="clock-time" id="clockTime">00:00:00</div>
+                        <div class="clock-date" id="clockDate">01.06.2026</div>
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="box-title">☆ Links ☆</div>
+                    <ul class="nav-links">
+                        <li><a href="https://github.com/besyuzkirk" class="nav-link" target="_blank">🐱 GitHub</a></li>
+                        <li><a href="https://www.instagram.com/besyuzkirk/" class="nav-link" target="_blank">📸
+                                Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/in/ahmet-karademir-66a53b16a/" class="nav-link"
+                                target="_blank">💼 LinkedIn</a></li>
+                        <li><a href="resume.pdf" class="nav-link" target="_blank">📄 Resume</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="box-title">☆ Music ☆</div>
+                    <div class="music-widget">
+                        <div class="now-playing" id="nowPlaying">♪ Click to play:</div>
+                        <div class="song-name" id="songName">Synthwave</div>
+                        <div class="music-bars" id="musicBars">
+                            <div class="bar bar1"></div>
+                            <div class="bar bar2"></div>
+                            <div class="bar bar3"></div>
+                            <div class="bar bar4"></div>
+                            <div class="bar bar5"></div>
+                            <div class="bar bar6"></div>
+                            <div class="bar bar7"></div>
+                        </div>
+                        <button class="music-play-btn" id="musicToggle" onclick="toggleMusic()">▶ PLAY</button>
+                        <audio id="bgMusic" src="synth.mp3" loop preload="auto"></audio>
+                    </div>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="box-title">☆ Web Ring ☆</div>
+                    <div class="webring">
+                        <a href="https://www.cameronsworld.net/" class="webring-link" target="_blank">⬅ Previous</a>
+                        <span class="webring-name">🔗 Retro Ring</span>
+                        <a href="https://www.myretrotvs.com/" class="webring-link" target="_blank">Next ➡</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="retro-footer">
+            <div class="footer-line"></div>
+            <div class="footer-content">
+                <p>Best viewed with <span class="blink">Internet Explorer 6.0</span> at 1024x768 resolution 😄</p>
+                <p>© 2026 Ahmet Karademir - All Rights Reserved</p>
+                <p class="footer-made">
+                    Made with ⚡ and pure HTML/CSS/JS
+                </p>
+                <div class="footer-badges">
+                    <span class="badge">HTML</span>
+                    <span class="badge">CSS</span>
+                    <span class="badge">JS</span>
+                    <span class="badge badge-cool">COOL!</span>
+                </div>
+                <div class="footer-decoration">·.·★·.·★·.·★·.·★·.·★·.·★·.·★·.·★·.·</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
