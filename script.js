@@ -149,7 +149,7 @@
     }
 })();
 
-// ─── Guestbook (localStorage based) ───
+// ─── Guestbook (Mailto based) ───
 function addGuestbookEntry() {
     const nameInput = document.getElementById('guestName');
     const messageInput = document.getElementById('guestMessage');
@@ -164,62 +164,14 @@ function addGuestbookEntry() {
         return;
     }
 
-    // Get existing entries
-    let entries = JSON.parse(localStorage.getItem('retroGuestbook') || '[]');
-
-    const now = new Date();
-    const dateStr = `${String(now.getDate()).padStart(2, '0')}.${String(now.getMonth() + 1).padStart(2, '0')}.${now.getFullYear()}`;
-
-    entries.unshift({
-        name: name,
-        message: message,
-        date: dateStr
-    });
-
-    // Keep max 50 entries
-    if (entries.length > 50) entries = entries.slice(0, 50);
-
-    localStorage.setItem('retroGuestbook', JSON.stringify(entries));
+    // Open mail client directly
+    const subject = encodeURIComponent(`Guestbook Message from ${name}`);
+    const body = encodeURIComponent(message);
+    window.location.href = `mailto:ahmtk1910@gmail.com?subject=${subject}&body=${body}`;
 
     // Clear inputs
     nameInput.value = '';
     messageInput.value = '';
-
-    // Re-render
-    renderGuestbook();
-}
-
-function renderGuestbook() {
-    const container = document.getElementById('guestbookEntries');
-    if (!container) return;
-
-    let entries = JSON.parse(localStorage.getItem('retroGuestbook') || '[]');
-
-    let html = '';
-
-    entries.forEach(entry => {
-        html += `
-            <div class="guest-entry">
-                <div class="guest-header">
-                    <span class="guest-name">🌟 ${escapeHtml(entry.name)}</span>
-                    <span class="guest-date">${escapeHtml(entry.date)}</span>
-                </div>
-                <div class="guest-msg">${escapeHtml(entry.message)}</div>
-            </div>
-        `;
-    });
-
-    if (entries.length === 0) {
-        html = '<div class="guest-entry"><div class="guest-msg" style="text-align:center; color:#666699;">No entries yet — be the first! ✏️</div></div>';
-    }
-
-    container.innerHTML = html;
-}
-
-function escapeHtml(text) {
-    const div = document.createElement('div');
-    div.textContent = text;
-    return div.innerHTML;
 }
 
 // ─── Music Player ───
@@ -262,7 +214,6 @@ document.addEventListener('click', () => {
 
 // ─── Initialize on load ───
 document.addEventListener('DOMContentLoaded', () => {
-    renderGuestbook();
     fetchWeather();
 });
 
