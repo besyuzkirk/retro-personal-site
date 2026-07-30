@@ -52,6 +52,18 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
+      - name: Validate SSH private key secret
+        shell: bash
+        env:
+          SERVER_SSH_KEY: ${{ secrets.SERVER_SSH_KEY }}
+        run: |
+          set -euo pipefail
+          test -n "$SERVER_SSH_KEY" || { echo "SERVER_SSH_KEY is empty"; exit 1; }
+          printf '%s\n' "$SERVER_SSH_KEY" | grep -q '^-----BEGIN OPENSSH PRIVATE KEY-----$' || {
+            echo "SERVER_SSH_KEY is not a valid OpenSSH private key. Copy the complete private key, including BEGIN/END lines."
+            exit 1
+          }
+
       - name: Deploy to Hetzner
         uses: appleboy/ssh-action@v1
         with:
@@ -59,7 +71,7 @@ jobs:
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.SERVER_SSH_KEY }}
           port: ${{ secrets.SERVER_PORT }}
-          script_stop: true
           command_timeout: 10m
           script: |
+            set -e
             /docker/retro-personal-site/deploy.sh
